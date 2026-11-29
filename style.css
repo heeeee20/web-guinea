@@ -25,7 +25,7 @@ a { color: #912454; }
 }
 .shell { width: 94%; margin: 0 auto; }
 
-/* 운세를 다시 뽑는 버튼입니다. */
+
 .fortune-draw {
   border: 1px solid #a44774;
   border-radius: 50px;
@@ -36,7 +36,7 @@ a { color: #912454; }
   font-weight: 750;
 }
 .fortune-draw:hover { background-color: #fac3df; }
-/* 처음 뽑는 버튼은 사진과 거리를 두고 연한 하늘색을 사용합니다. */
+
 .fortune-first-draw {
   margin-top: 12px;
   border-color: #a7c8dc;
@@ -66,7 +66,7 @@ a { color: #912454; }
 }
 .guinea-photo { display: block; width: 12%; min-width: 68px; max-width: 120px; height: auto; }
 
-/* 기니 사진 바로 옆에 말풍선을 놓고 꼬리를 사진 쪽으로 향하게 합니다. */
+
 .speech-bubble, .region-label {
   position: relative;
   border: 1px solid #d8aabe;
@@ -139,7 +139,6 @@ a { color: #912454; }
 }
 #siteMenu a:hover, #siteMenu button:hover { background-color: #f8dfeb; }
 
-/* 선택한 기니가 사진 위 말풍선으로 지역 이름을 대답합니다. */
 .page-content { padding: 41.6px 0 48px; }
 #siteContent .page-content { padding-top: 16px; }
 .region-picker {
@@ -199,7 +198,7 @@ a { color: #912454; }
 .dish strong { color: #6e4d5e; margin-right: 4.8px; }
 .card-footer { margin-top: 12px; border-top: 1px solid #d8aabe; padding-top: 10.4px; }
 .card-footer p { margin: 0; }
-/* 지도 링크는 작은 테두리 상자로 표시합니다. */
+
 .card-footer > a {
   padding: 4px 8.8px;
   border: 1px solid #d8aabe;
@@ -211,14 +210,16 @@ a { color: #912454; }
 .stars { color: #912454; }
 .site-footer { border-top: 1px solid #d8aabe; padding: 17.6px 0; color: #6e4d5e; }
 
-/* 메뉴 설명 옆에는 추천 메뉴 사진 한 장만 작게 보여 줍니다. */
+
+
 .restaurant-overview {
   display: flex;
   align-items: flex-start;
   gap: 8.8px 18.4px;
   margin-top: 8px;
 }
-/* 설명 길이와 관계없이 사진을 오른쪽 끝에 배치합니다. */
+
+
 .restaurant-preview {
   margin-left: auto;
   flex-shrink: 0;
@@ -270,7 +271,8 @@ a { color: #912454; }
   max-width: 280px;
   height: auto;
 }
-/* 고기 운세의 단체 사진은 일곱 마리가 모두 보이게 맞춥니다. */
+
+
 .fortune-guinea.group-photo { object-fit: contain; }
 .fortune-result { width: 100%; }
 .fortune-message {
@@ -301,12 +303,12 @@ a { color: #912454; }
   .restaurant-overview { flex-direction: column; }
 }
 
-/* 좁은 화면에서도 말풍선이 줄바꿈될 자리를 확보합니다. */
+
 @media (max-width: 384px) {
   .fortune-section { min-height: 456px; }
 }
 
-/* 화면이 좁을 때 제목과 지역 사진 크기를 줄입니다. */
+
 @media (max-width: 600px) {
   .hero .speech-bubble { font-size: 24px; padding: 8px 10px; }
   .hero { gap: 12px; }
@@ -320,5 +322,5 @@ a { color: #912454; }
 @media (max-width: 380px) {
   .restaurant-preview img { width: 40vw; height: 25vw; }
 }
-/* 숨김 클래스: 자바스크립트에서 붙이거나 제거합니다. */
+
 .hide { display: none; }
