@@ -6,7 +6,6 @@
   <title>청주에서 뭐 먹을기니?! | 기니의 맛집 추천</title>
   <!-- 같은 폴더의 스타일과 동작 파일을 상대경로로 불러옵니다. -->
   <link rel="stylesheet" href="./style.css">
-  <script src="./script.js" defer></script>
 </head>
 <body>
   <div id="siteContent" class="site-frame">
@@ -15,14 +14,14 @@
     <div class="shell masthead">
       <a class="site-name" href="./index.html">기니의 맛집 추천</a>
       <div class="menu-wrap">
-        <button id="hamburger" class="menu-toggle" type="button" aria-label="메뉴" aria-controls="siteMenu">
-          <span aria-hidden="true"></span>
+        <button id="hamburger" class="menu-toggle" type="button" aria-label="메뉴">
+          <span></span>
         </button>
         <nav id="siteMenu" aria-label="사이트 메뉴" class="hide">
-          <button class="region-choice" type="button" value="gagyeong" aria-controls="gagyeong">가경</button>
-          <button class="region-choice" type="button" value="jiwell" aria-controls="jiwell">지웰</button>
-          <button class="region-choice" type="button" value="seongan" aria-controls="seongan">성안길</button>
-          <button class="region-choice" type="button" value="etc" aria-controls="etc">그 외</button>
+          <button class="region-choice" type="button" value="gagyeong">가경</button>
+          <button class="region-choice" type="button" value="jiwell">지웰</button>
+          <button class="region-choice" type="button" value="seongan">성안길</button>
+          <button class="region-choice" type="button" value="etc">그 외</button>
           <a href="./fortune.html">오늘의 끼니 운세</a>
         </nav>
       </div>
@@ -35,26 +34,26 @@
   <main class="shell page-content">
     <!-- 지역을 선택하면 해당 기니피그가 말풍선으로 대답합니다. -->
     <nav id="regionPicker" class="region-picker" aria-label="맛집 지역 선택">
-      <button class="region-btn region-choice" type="button" value="gagyeong" aria-label="가경끼니" aria-controls="gagyeong">
-        <span class="region-label" aria-hidden="true">가경끼니</span>
+      <button class="region-btn region-choice" type="button" value="gagyeong" aria-label="가경끼니">
+        <span class="region-label">가경끼니</span>
         <img src="./images/gagyeong.png" alt="">
       </button>
-      <button class="region-btn region-choice" type="button" value="jiwell" aria-label="지웰끼니" aria-controls="jiwell">
-        <span class="region-label" aria-hidden="true">지웰끼니</span>
+      <button class="region-btn region-choice" type="button" value="jiwell" aria-label="지웰끼니">
+        <span class="region-label">지웰끼니</span>
         <img src="./images/jiwell.png" alt="">
       </button>
-      <button class="region-btn region-choice" type="button" value="seongan" aria-label="성안길끼니" aria-controls="seongan">
-        <span class="region-label" aria-hidden="true">성안길끼니</span>
+      <button class="region-btn region-choice" type="button" value="seongan" aria-label="성안길끼니">
+        <span class="region-label">성안길끼니</span>
         <img src="./images/seongan.png" alt="">
       </button>
-      <button class="region-btn region-choice" type="button" value="etc" aria-label="그외끼니" aria-controls="etc">
-        <span class="region-label" aria-hidden="true">다른끼니</span>
+      <button class="region-btn region-choice" type="button" value="etc" aria-label="그외끼니">
+        <span class="region-label">다른끼니</span>
         <img src="./images/etc.png" alt="">
       </button>
     </nav>
 
     <!-- 식당 카드에는 images/restaurants 폴더의 추천 메뉴 사진을 한 장씩 넣습니다. -->
-    <section class="area-section hide" id="gagyeong" aria-labelledby="gagyeong-title">
+    <section class="area-section hide" id="gagyeong">
       <div class="section-heading">
         <h2 id="gagyeong-title">가경끼니</h2>
       </div>
@@ -69,12 +68,12 @@
               <p> 웨이팅 없이는 못 간다는 라멘 맛집이에요. 농후한 스프에 면과 차슈를 찍어먹는 츠케멘 추천! </p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-01.jpg" alt="아츠마리준 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-01.jpg" alt="아츠마리준 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 4점">★★★★☆</span></p>
-            <a href="https://naver.me/FLENMYm4" target="_blank" rel="noopener noreferrer">네이버 지도 (아츠마리준)</a>
+            <a href="https://naver.me/FLENMYm4" target="_blank">네이버 지도 (아츠마리준)</a>
           </div>
         </div>
       </article>
@@ -90,12 +89,12 @@
               <p> 저렴하지만 맛있는 양식 맛집이에요. 올리브 오일에 마늘과 새우로 맛을 낸 감바스 오일 파스타 추천! </p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-02.jpg" alt="믹스레스토랑 본점 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-02.jpg" alt="믹스레스토랑 본점 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p> 기니의 별점 <span class="stars" aria-label="5점 만점에 5점">★★★★★</span></p>
-            <a href="https://naver.me/574FUd47" target="_blank" rel="noopener noreferrer">네이버 지도 (믹스레스토랑)</a>
+            <a href="https://naver.me/574FUd47" target="_blank">네이버 지도 (믹스레스토랑)</a>
           </div>
         </div>
       </article>
@@ -111,12 +110,12 @@
               <p> 다양한 과일 산도를 취향껏 먹을 수 있어요. 달달한 딸기만을 선별한 프리미엄 딸기산도 추천! </p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-03.jpg" alt="오하요산도 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-03.jpg" alt="오하요산도 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 4점">★★★★☆</span></p>
-            <a href="https://naver.me/xgXy06UW" target="_blank" rel="noopener noreferrer">네이버 지도 (오하요산도)</a>
+            <a href="https://naver.me/xgXy06UW" target="_blank">네이버 지도 (오하요산도)</a>
           </div>
         </div>
       </article>
@@ -125,7 +124,7 @@
 
 
     
-    <section class="area-section hide" id="jiwell" aria-labelledby="jiwell-title">
+    <section class="area-section hide" id="jiwell">
       <div class="section-heading">
         <h2 id="jiwell-title">지웰끼니</h2>
       </div>
@@ -140,12 +139,12 @@
               <p> 개별 룸이 있어 여럿이 편하게 식사하기 좋아요. 솥밥과 고기에 쌈 채소와 반찬을 곁들인 한 상 정식 추천! </p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-04.jpg" alt="고원집 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-04.jpg" alt="고원집 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 4점">★★★★☆</span></p>
-            <a href="https://naver.me/FDc3aFo4" target="_blank" rel="noopener noreferrer">네이버 지도 (고원집)</a>
+            <a href="https://naver.me/FDc3aFo4" target="_blank">네이버 지도 (고원집)</a>
           </div>
         </div>
       </article>
@@ -161,12 +160,12 @@
               <p>분위기 좋은 브런치 맛집이에요. 제공되는 빵위에 함께 올려먹는 한우 미트볼 추천!</p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-05.jpg" alt="에디트 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-05.jpg" alt="에디트 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 5점">★★★★★</span></p>
-            <a href="https://naver.me/51uKJWtK" target="_blank" rel="noopener noreferrer">네이버 지도 (에디트)</a>
+            <a href="https://naver.me/51uKJWtK" target="_blank">네이버 지도 (에디트)</a>
           </div>
         </div>
       </article>
@@ -175,7 +174,7 @@
 
 
 
-    <section class="area-section hide" id="seongan" aria-labelledby="seongan-title">
+    <section class="area-section hide" id="seongan">
       <div class="section-heading">
         <h2 id="seongan-title">성안길끼니</h2>
       </div>
@@ -190,12 +189,12 @@
               <p> 멕시코의 맛과 분위기 있는 공간을 즐길 수 있어요. 한국식으로 재해석한 불고기 타코 추천!</p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-06.jpg" alt="코우너 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-06.jpg" alt="코우너 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 5점">★★★★★</span></p>
-            <a href="https://naver.me/xaTbFSHL" target="_blank" rel="noopener noreferrer">네이버 지도 (코우너)</a>
+            <a href="https://naver.me/xaTbFSHL" target="_blank">네이버 지도 (코우너)</a>
           </div>
         </div>
       </article>
@@ -211,12 +210,12 @@
               <p> 혼밥하기 좋은 퀄리티 좋은 스시 맛집이에요. 알찬 구성의 오마카세 스시 추천!</p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-07.jpg" alt="카와이스시 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-07.jpg" alt="카와이스시 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 4점">★★★★☆</span></p>
-            <a href="https://naver.me/xWTnhNzt" target="_blank" rel="noopener noreferrer">네이버 지도 (카와이스시)</a>
+            <a href="https://naver.me/xWTnhNzt" target="_blank">네이버 지도 (카와이스시)</a>
           </div>
         </div>
       </article>
@@ -232,12 +231,12 @@
               <p> 보기에 아름답고 먹기도 좋은 디저트들이 있어요. 제철과일케이크와 함께 먹는 오로르 추천!</p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-08.jpg" alt="미루아 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-08.jpg" alt="미루아 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 4점">★★★★☆</span></p>
-            <a href="https://naver.me/5nhDFclQ" target="_blank" rel="noopener noreferrer">네이버 지도 (미루아)</a>
+            <a href="https://naver.me/5nhDFclQ" target="_blank">네이버 지도 (미루아)</a>
           </div>
         </div>
       </article>
@@ -246,7 +245,7 @@
 
 
 
-    <section class="area-section hide" id="etc" aria-labelledby="etc-title">
+    <section class="area-section hide" id="etc">
       <div class="section-heading">
         <h2 id="etc-title">다른끼니</h2>
       </div>
@@ -261,12 +260,12 @@
               <p> 쫄깃하고 매콤한 닭발을 편하게 먹을 수 있어요. 불향이 확 올라오는 뼈없는 불닭발 추천!</p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-09.jpg" alt="신화불날개 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-09.jpg" alt="신화불날개 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 5점">★★★★★</span></p>
-            <a href="https://naver.me/xf5A4szY" target="_blank" rel="noopener noreferrer">네이버 지도 (신화불날개)</a>
+            <a href="https://naver.me/xf5A4szY" target="_blank">네이버 지도 (신화불날개)</a>
           </div>
         </div>
       </article>
@@ -282,12 +281,12 @@
               <p>매콤한 쭈꾸미와 삼겹살의 믿고 먹는 조합이에요. 쭈꾸미삼겹살 안 매운맛 추천!</p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-10.jpg" alt="파동쭈꾸미삼겹살 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-10.jpg" alt="파동쭈꾸미삼겹살 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 4점">★★★★☆</span></p>
-            <a href="https://naver.me/xQe2SrjB" target="_blank" rel="noopener noreferrer">네이버 지도 (파동쭈삼)</a>
+            <a href="https://naver.me/xQe2SrjB" target="_blank">네이버 지도 (파동쭈삼)</a>
           </div>
         </div>
       </article>
@@ -303,12 +302,12 @@
               <p>바삭한 치킨과 떡볶이를 함께 먹을 수 있어요. 치킨로제떡볶이세트 추천!</p>
             </div>
             <div class="restaurant-preview">
-              <img src="./images/restaurants/img-11.jpg" alt="고기랑마늘떡볶이&amp;치킨 음식 사진" loading="lazy">
+              <img src="./images/restaurants/img-11.jpg" alt="고기랑마늘떡볶이&amp;치킨 음식 사진">
             </div>
           </div>
           <div class="card-footer">
             <p>기니의 별점 <span class="stars" aria-label="5점 만점에 4점">★★★★☆</span></p>
-            <a href="https://naver.me/xqbJd6cx" target="_blank" rel="noopener noreferrer">네이버 지도 (고마떡)</a>
+            <a href="https://naver.me/xqbJd6cx" target="_blank">네이버 지도 (고마떡)</a>
           </div>
         </div>
       </article>
@@ -321,5 +320,6 @@
     <div class="shell">기니의 맛집 추천_<br> 문의 : (043) 714-7121 </div>
   </footer>
   </div>
+  <script src="./script.js"></script>
 </body>
 </html>

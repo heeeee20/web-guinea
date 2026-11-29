@@ -1,67 +1,68 @@
 /* 페이지 전체에서 공유하는 색과 가로 폭입니다. */
-/* 공통 색상은 각 영역에 직접 지정합니다. */
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  background: #f2dce7;
+  background-color: #f2dce7;
   color: #33222b;
-  font: 1rem/1.65 "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-  word-break: keep-all;
+  font-size: 16px;
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
 }
 
-button, a { font: inherit; }
-button { cursor: pointer; color: inherit; }
-a { color: #912454; text-underline-offset: .2em; }
-:focus-visible { outline: 3px solid #912454; outline-offset: 4px; }
+button {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-size: 16px;
+  color: #33222b;
+}
+a { color: #912454; }
 .site-frame {
   width: 94%;
   max-width: 1056px;
   min-height: 100vh;
   margin: 0 auto;
-  background: #fff8fb;
+  background-color: #fff8fb;
 }
 .shell { width: 94%; margin: 0 auto; }
 
 /* 운세를 다시 뽑는 버튼입니다. */
 .fortune-draw {
   border: 1px solid #a44774;
-  border-radius: 99rem;
-  padding: .5rem 1.5rem;
-  background: #f3a9cd;
+  border-radius: 50px;
+  padding: 8px 24px;
+  background-color: #f3a9cd;
   color: #361727;
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 750;
 }
-.fortune-draw:hover { background: #fac3df; }
+.fortune-draw:hover { background-color: #fac3df; }
 /* 처음 뽑는 버튼은 사진과 거리를 두고 연한 하늘색을 사용합니다. */
 .fortune-first-draw {
-  margin-top: .75rem;
+  margin-top: 12px;
   border-color: #a7c8dc;
-  background: #d9edf8;
+  background-color: #d9edf8;
   color: #223e52;
 }
-.fortune-first-draw:hover { background: #cde5f3; }
+.fortune-first-draw:hover { background-color: #cde5f3; }
 
 /* 헤더 사진의 직사각형 비율과 원본 모서리를 유지합니다. */
-.site-header { background: #f7dce8; border-bottom: 1px solid #d8aabe; }
+.site-header { background-color: #f7dce8; border-bottom: 1px solid #d8aabe; }
 .masthead {
-  min-height: 4.4rem;
+  height: 70.4px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: .7rem;
+  gap: 11.2px;
   border-bottom: 1px solid #d8aabe;
 }
 .site-name { color: #33222b; text-decoration: none; font-weight: 700; }
-#siteContent .masthead { min-height: 3.5rem; }
+#siteContent .masthead { height: 56px; }
 .hero {
   display: flex;
   align-items: center;
-  justify-content: end;
-  gap: 1.25rem;
-  padding: 1rem 0;
+  justify-content: flex-end;
+  gap: 20px;
+  padding: 16px 0;
 }
 .guinea-photo { display: block; width: 12%; min-width: 68px; max-width: 120px; height: auto; }
 
@@ -69,24 +70,23 @@ a { color: #912454; text-underline-offset: .2em; }
 .speech-bubble, .region-label {
   position: relative;
   border: 1px solid #d8aabe;
-  border-radius: .85rem;
-  background: #fff;
+  border-radius: 13.6px;
+  background-color: #fff;
 }
 .hero .speech-bubble {
   margin: 0;
-  padding: .85rem 1.35rem;
-  font-size: 2.8rem;
-  line-height: 1.14;
-  letter-spacing: -.055em;
+  padding: 13.6px 21.6px;
+  font-size: 44.8px;
+  letter-spacing: -2.464px;
 }
 .speech-bubble::before, .region-label::before {
   content: "";
   position: absolute;
-  width: .65rem;
-  height: .65rem;
+  width: 10.4px;
+  height: 10.4px;
   border: solid #d8aabe;
   border-width: 0 1px 0 0;
-  background: inherit;
+  background-color: #fff;
 }
 .speech-bubble::before {
   top: 50%;
@@ -97,126 +97,126 @@ a { color: #912454; text-underline-offset: .2em; }
 
 .menu-wrap { position: relative; }
 .menu-toggle {
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border: 1px solid #d8aabe;
-  border-radius: .38rem;
-  background: #fff;
+  border-radius: 6.08px;
+  background-color: #fff;
 }
-.menu-toggle:hover { background: #f8dfeb; }
+.menu-toggle:hover { background-color: #f8dfeb; }
 .menu-toggle span {
-  width: 1.07rem;
+  width: 17.12px;
   height: 2px;
-  background: currentColor;
-  box-shadow: 0 -5px currentColor, 0 5px currentColor;
+  background-color: #33222b;
+  box-shadow: 0 -5px #33222b, 0 5px #33222b;
 }
 #siteMenu {
   position: absolute;
   z-index: 2;
   top: 52px;
   right: 0;
-  width: 11rem;
-  padding: .4rem;
+  width: 176px;
+  padding: 6.4px;
   border: 1px solid #d8aabe;
-  border-radius: .45rem;
-  background: #fff;
-  box-shadow: 0 .5rem 1.2rem #24142126;
+  border-radius: 7.2px;
+  background-color: #fff;
+  box-shadow: 0 8px 19.2px #24142126;
 }
 #siteMenu a, #siteMenu button {
   display: block;
   width: 100%;
-  padding: .55rem .72rem;
+  padding: 8.8px 11.52px;
   border: 0;
-  border-radius: .3rem;
-  background: transparent;
+  border-radius: 4.8px;
+  background-color: transparent;
   color: #33222b;
   text-align: left;
   text-decoration: none;
 }
-#siteMenu a:hover, #siteMenu button:hover { background: #f8dfeb; }
+#siteMenu a:hover, #siteMenu button:hover { background-color: #f8dfeb; }
 
 /* 선택한 기니가 사진 위 말풍선으로 지역 이름을 대답합니다. */
-.page-content { padding: 2.6rem 0 3rem; }
-#siteContent .page-content { padding-top: 1rem; }
+.page-content { padding: 41.6px 0 48px; }
+#siteContent .page-content { padding-top: 16px; }
 .region-picker {
   display: flex;
-  gap: .9rem;
-  max-width: 46rem;
+  gap: 14.4px;
+  max-width: 736px;
   margin-left: auto; margin-right: auto;
 }
 .region-btn {
-  display: grid;
-  justify-items: center;
-  align-content: end;
-  grid-template-rows: auto 1fr;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 140px;
   width: 25%;
-  min-width: 0;
-  gap: .45rem;
-  background: transparent;
+  gap: 7.2px;
+  background-color: transparent;
   border: 0;
-  border-radius: .65rem;
-  padding: .12rem .5rem .3rem;
+  border-radius: 10.4px;
+  padding: 1.92px 8px 4.8px;
   font-weight: 750;
 }
-.region-btn:hover { background: #f8dfeb; }
+.region-btn:hover { background-color: #f8dfeb; }
 .region-btn.selected { color: #912454; }
 .region-label {
-  visibility: hidden;
-  padding: .12rem .65rem;
-  font-size: 1rem;
-  line-height: 1.35;
+  display: none;
+  padding: 1.92px 10.4px;
+  font-size: 16px;
   white-space: nowrap;
 }
 .region-label::before {
   left: 50%;
   bottom: -1px;
-  width: .45rem;
-  height: .45rem;
+  width: 7.2px;
+  height: 7.2px;
   border-bottom-width: 1px;
   transform: translate(-50%, 50%) rotate(45deg);
 }
-.region-btn.selected .region-label { visibility: visible; }
-.region-btn img { display: block; width: 100%; height: 6.25rem; object-fit: contain; object-position: center bottom; }
+.region-btn.selected .region-label { display: block; }
+.region-btn img { display: block; width: 100%; height: 100px; object-fit: contain; }
 
 /* 식당 카드를 한 줄에 하나씩 보여 줍니다. */
-.area-section { margin-top: 1.5rem; }
-.section-heading { border-bottom: 1px solid #d8aabe; padding-bottom: 1rem; margin-bottom: 1rem; }
-.section-heading h2 { margin: 0; font-size: 2.5rem; letter-spacing: -.04em; }
+.area-section { margin-top: 24px; }
+.section-heading { border-bottom: 1px solid #d8aabe; padding-bottom: 16px; margin-bottom: 16px; }
+.section-heading h2 { margin: 0; font-size: 40px; letter-spacing: -1.6px; }
 .restaurant, .fortune-section {
   border: 1px solid #d8aabe;
-  background: #fff;
-  border-radius: .45rem;
-  padding: 1.5rem;
-  margin-bottom: .85rem;
+  background-color: #fff;
+  border-radius: 7.2px;
+  padding: 24px;
+  margin-bottom: 13.6px;
 }
-.card-heading, .card-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .45rem 1rem; }
-.card-heading h3 { margin: 0; font-size: 1.23rem; }
-.category { display: inline-block; margin-right: .4rem; color: #912454; font-size: .9rem; }
-.description p { margin: .45rem 0; }
-.dish strong { color: #6e4d5e; margin-right: .3rem; }
-.card-footer { margin-top: .75rem; border-top: 1px solid #d8aabe; padding-top: .65rem; }
+.card-heading, .card-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 7.2px 16px; }
+.card-heading h3 { margin: 0; font-size: 19.68px; }
+.category { display: inline-block; margin-right: 6.4px; color: #912454; font-size: 14.4px; }
+.description p { margin: 7.2px 0; }
+.dish strong { color: #6e4d5e; margin-right: 4.8px; }
+.card-footer { margin-top: 12px; border-top: 1px solid #d8aabe; padding-top: 10.4px; }
 .card-footer p { margin: 0; }
 /* 지도 링크는 작은 테두리 상자로 표시합니다. */
 .card-footer > a {
-  padding: .25rem .55rem;
+  padding: 4px 8.8px;
   border: 1px solid #d8aabe;
-  border-radius: .38rem;
-  font-size: .82rem;
+  border-radius: 6.08px;
+  font-size: 13.12px;
   text-decoration: none;
 }
-.card-footer > a:hover { background: #f8dfeb; }
+.card-footer > a:hover { background-color: #f8dfeb; }
 .stars { color: #912454; }
-.site-footer { border-top: 1px solid #d8aabe; padding: 1.1rem 0; color: #6e4d5e; }
+.site-footer { border-top: 1px solid #d8aabe; padding: 17.6px 0; color: #6e4d5e; }
 
 /* 메뉴 설명 옆에는 추천 메뉴 사진 한 장만 작게 보여 줍니다. */
 .restaurant-overview {
   display: flex;
-  align-items: start;
-  gap: .55rem 1.15rem;
-  margin-top: .5rem;
+  align-items: flex-start;
+  gap: 8.8px 18.4px;
+  margin-top: 8px;
 }
 /* 설명 길이와 관계없이 사진을 오른쪽 끝에 배치합니다. */
 .restaurant-preview {
@@ -227,47 +227,48 @@ a { color: #912454; text-underline-offset: .2em; }
   display: block;
   width: 152px;
   max-width: 40vw;
-  aspect-ratio: 8 / 5;
-  border-radius: .35rem;
+  height: 95px;
+  border-radius: 5.6px;
   object-fit: cover;
 }
 
 /* 운세는 식당 소개와 같은 카드 폭으로 보여 줍니다. */
 .fortune-section {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  min-height: 27rem;
-  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 432px;
+  margin-top: 20px;
 }
 .fortune-section h1 {
   margin: 0;
-  font-size: 1.65rem;
-  letter-spacing: -.04em;
+  font-size: 26.4px;
+  letter-spacing: -1.056px;
 }
 .fortune-content {
   width: 100%;
   max-width: 464px;
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: .55rem;
-  margin: .55rem auto 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 340px;
+  gap: 8.8px;
+  margin: 8.8px auto 0;
   text-align: center;
 }
 .fortune-guinea {
   display: block;
   width: 200px;
   max-width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
+  height: 150px;
   object-fit: cover;
-  background: #fff8fb;
-  border-radius: .4rem;
+  background-color: #fff8fb;
+  border-radius: 6.4px;
 }
 .fortune-cover {
   width: 78%;
-  max-width: 17.5rem;
-  aspect-ratio: auto;
+  max-width: 280px;
+  height: auto;
 }
 /* 고기 운세의 단체 사진은 일곱 마리가 모두 보이게 맞춥니다. */
 .fortune-guinea.group-photo { object-fit: contain; }
@@ -275,34 +276,34 @@ a { color: #912454; text-underline-offset: .2em; }
 .fortune-message {
   position: relative;
   white-space: pre-line;
-  margin: .3rem 0 .65rem;
-  padding: .65rem .85rem;
+  margin: 4.8px 0 10.4px;
+  padding: 10.4px 13.6px;
   border: 1px solid #d8aabe;
-  border-radius: .85rem;
-  background: #fff8fb;
+  border-radius: 13.6px;
+  background-color: #fff8fb;
 }
 .fortune-message::before {
   content: "";
   position: absolute;
   top: 0;
   left: 50%;
-  width: .7rem;
-  height: .7rem;
+  width: 11.2px;
+  height: 11.2px;
   border: solid #d8aabe;
   border-width: 1px 0 0 1px;
-  background: inherit;
+  background-color: #fff8fb;
   transform: translate(-50%, -50%) rotate(45deg);
 }
 .fortune-dish { margin: 0; }
 .fortune-dish strong { color: #912454; }
-@media (max-width: 34rem) {
-  .masthead { min-height: 3.75rem; }
+@media (max-width: 544px) {
+  .masthead { height: 60px; }
   .restaurant-overview { flex-direction: column; }
 }
 
 /* 좁은 화면에서도 말풍선이 줄바꿈될 자리를 확보합니다. */
-@media (max-width: 24rem) {
-  .fortune-section { min-height: 28.5rem; }
+@media (max-width: 384px) {
+  .fortune-section { min-height: 456px; }
 }
 
 /* 화면이 좁을 때 제목과 지역 사진 크기를 줄입니다. */
@@ -310,11 +311,14 @@ a { color: #912454; text-underline-offset: .2em; }
   .hero .speech-bubble { font-size: 24px; padding: 8px 10px; }
   .hero { gap: 12px; }
   .region-picker { gap: 3px; }
-  .region-btn { padding: 2px; }
+  .region-btn { padding: 2px; height: 88px; }
   .region-btn img { height: 55px; }
   .region-label { font-size: 12px; padding: 2px 4px; }
   .restaurant, .fortune-section { padding: 14px; }
   .section-heading h2 { font-size: 27px; }
+}
+@media (max-width: 380px) {
+  .restaurant-preview img { width: 40vw; height: 25vw; }
 }
 /* 숨김 클래스: 자바스크립트에서 붙이거나 제거합니다. */
 .hide { display: none; }
